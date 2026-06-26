@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>Suhuf – Eco-Eid Hampers 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --earth: #2D4A2D;
+      --leaf: #4A7A3A;
+      --cream: #F7F3EC;
+      --sand: #E8DFD0;
+      --bark: #8B6914;
+      --text-dk: #1A2A1A;
+      --text-md: #4A5A3A;
+      --text-lt: #7A8A6A;
+      --white: #FFFFFF;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: 0.25s ease;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--cream);
+      color: var(--text-dk);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(247, 243, 236, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(45, 74, 45, 0.12);
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo-mark {
+      width: 36px;
+      height: 36px;
+      background: var(--earth);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      color: var(--earth);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      color: var(--text-md);
+      text-decoration: none;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--earth);
+    }
+
+    .nav-cta {
+      background: var(--earth);
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--leaf);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      padding: 80px 5% 60px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 60px;
+      background: linear-gradient(135deg, #F7F3EC 0%, #EDE4D5 60%, #E0D5C0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(74, 122, 58, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(45, 74, 45, 0.1);
+      color: var(--earth);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge .dot {
+      width: 6px;
+      height: 6px;
+      background: var(--leaf);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .hero-eyebrow {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-lt);
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 52px);
+      line-height: 1.1;
+      color: var(--earth);
+      margin-bottom: 20px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--leaf);
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-md);
+      max-width: 440px;
+      margin-bottom: 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--earth);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.25s;
+      letter-spacing: 0.3px;
+    }
+
+    .btn-primary:hover {
+      background: var(--leaf);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      color: var(--earth);
+      border: 1.5px solid var(--earth);
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.25s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(45, 74, 45, 0.06);
+    }
+
+    .hero-price {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--text-lt);
+    }
+
+    .hero-price strong {
+      color: var(--earth);
+      font-size: 15px;
+    }
+
+    .hero-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 14px;
+    }
+
+    .hero-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 1;
+      border: 1px solid rgba(139, 105, 20, 0.12);
+    }
+
+    .hero-card:first-child {
+      grid-column: span 2;
+      aspect-ratio: 2 / 1;
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* STATS */
+    .stats {
+      background: var(--earth);
+      padding: 40px 5%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .stat {
+      padding: 0 24px;
+      border-right: 1px solid rgba(255, 255, 255, 0.15);
+      text-align: center;
+    }
+
+    .stat:last-child {
+      border-right: none;
+    }
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.65);
+      margin-top: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    /* SECTION WRAPPER */
+    .section {
+      padding: 80px 5%;
+    }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--leaf);
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: var(--earth);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 16px;
+      color: var(--text-md);
+      max-width: 520px;
+      line-height: 1.7;
+      margin-bottom: 48px;
+    }
+
+    /* ABOUT */
+    .about {
+      background: var(--white);
+      padding: 80px 5%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      font-style: italic;
+      color: var(--earth);
+      line-height: 1.5;
+      border-left: 3px solid var(--leaf);
+      padding-left: 24px;
+      margin: 32px 0;
+    }
+
+    .about-text {
+      font-size: 15px;
+      color: var(--text-md);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .about-visual {
+      background: linear-gradient(160deg, #2D4A2D, #4A7A3A);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .about-feature {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .about-icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .about-feat-title {
+      font-weight: 500;
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .about-feat-desc {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.6;
+    }
+
+    /* PACKAGES */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .pkg-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--sand);
+      transition: all 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pkg-card:hover {
+      border-color: var(--leaf);
+      transform: translateY(-3px);
+    }
+
+    .pkg-card.featured {
+      border: 2px solid var(--leaf);
+      position: relative;
+    }
+
+    .pkg-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--leaf);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      padding: 4px 10px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+
+    .pkg-img {
+      height: 160px;
+      overflow: hidden;
+      background: #f0ebe0;
+    }
+
+    .pkg-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pkg-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pkg-num {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--text-lt);
+      margin-bottom: 6px;
+    }
+
+    .pkg-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      color: var(--earth);
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .pkg-desc {
+      font-size: 12px;
+      color: var(--text-md);
+      line-height: 1.6;
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .pkg-items {
+      margin-bottom: 16px;
+    }
+
+    .pkg-item {
+      font-size: 11px;
+      color: var(--text-md);
+      display: flex;
+      gap: 6px;
+      align-items: flex-start;
+      margin-bottom: 4px;
+    }
+
+    .pkg-item::before {
+      content: '✓';
+      color: var(--leaf);
+      font-weight: 600;
+      font-size: 11px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .pkg-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--sand);
+      padding-top: 14px;
+      margin-top: auto;
+    }
+
+    .pkg-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--earth);
+    }
+
+    .pkg-price span {
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--text-lt);
+      font-family: 'Inter', sans-serif;
+    }
+
+    .pkg-order {
+      background: var(--earth);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 16px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-weight: 500;
+    }
+
+    .pkg-order:hover {
+      background: var(--leaf);
+    }
+
+    .packages-row2 {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    /* SPECIAL EDITION */
+    .special {
+      margin: 0 5%;
+      background: linear-gradient(135deg, var(--earth), var(--leaf));
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 80px;
+    }
+
+    .special::after {
+      content: '';
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 300px;
+      height: 300px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 50%;
+    }
+
+    .special-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+
+    .special-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      color: #fff;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .special-title em {
+      font-style: italic;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .special-desc {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.75);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      max-width: 480px;
+    }
+
+    .special-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .special-pill {
+      background: rgba(255, 255, 255, 0.15);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 11px;
+      padding: 4px 12px;
+      border-radius: 12px;
+    }
+
+    .special-cta {
+      background: #fff;
+      color: var(--earth);
+      padding: 12px 28px;
+      border-radius: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.2s;
+    }
+
+    .special-cta:hover {
+      transform: scale(1.02);
+    }
+
+    .special-price-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-md);
+      padding: 32px 36px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .special-price-label {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.65);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .special-price-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .special-price-note {
+      font-size: 10px;
+      color: rgba(255, 255, 255, 0.55);
+      margin-top: 4px;
+    }
+
+    .limited {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    /* ECO VALUES */
+    .eco {
+      background: var(--white);
+      padding: 80px 5%;
+    }
+
+    .eco-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .eco-card {
+      padding: 32px;
+      background: var(--cream);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--sand);
+    }
+
+    .eco-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(45, 74, 45, 0.1);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+
+    .eco-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      color: var(--earth);
+      margin-bottom: 10px;
+    }
+
+    .eco-desc {
+      font-size: 13px;
+      color: var(--text-md);
+      line-height: 1.7;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: var(--cream);
+      padding: 80px 5%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .contact-info {
+      font-size: 14px;
+      color: var(--text-md);
+      line-height: 1.8;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding: 14px 16px;
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--sand);
+    }
+
+    .contact-row-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(45, 74, 45, 0.1);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .contact-row-label {
+      font-size: 11px;
+      color: var(--text-lt);
+      margin-bottom: 2px;
+      letter-spacing: 0.3px;
+    }
+
+    .contact-row-val {
+      font-size: 14px;
+      color: var(--text-dk);
+      font-weight: 500;
+    }
+
+    .contact-form {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      border: 1px solid var(--sand);
+    }
+
+    .form-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--earth);
+      margin-bottom: 6px;
+    }
+
+    .form-sub {
+      font-size: 13px;
+      color: var(--text-lt);
+      margin-bottom: 24px;
+    }
+
+    .form-row {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      font-size: 12px;
+      color: var(--text-md);
+      font-weight: 500;
+      margin-bottom: 6px;
+      display: block;
+      letter-spacing: 0.3px;
+    }
+
+    .form-input,
+    .form-select {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--sand);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      color: var(--text-dk);
+      background: var(--cream);
+      outline: none;
+      transition: border-color 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .form-input:focus,
+    .form-select:focus {
+      border-color: var(--leaf);
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 12px;
+      background: var(--earth);
+      color: #fff;
+      border: none;
+      border-radius: 24px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 8px;
+      font-family: 'Inter', sans-serif;
+      letter-spacing: 0.3px;
+    }
+
+    .form-submit:hover {
+      background: var(--leaf);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--earth);
+      padding: 40px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: #fff;
+    }
+
+    .footer-tagline {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.5);
+      margin-top: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    .footer-copy {
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.35);
+      text-align: right;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding-top: 100px;
+      }
+      .hero-title {
+        font-size: 36px;
+      }
+      .hero-visual {
+        display: none;
+      }
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      .stat {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 12px 0;
+      }
+      .about,
+      .contact {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .packages-grid {
+        grid-template-columns: 1fr;
+      }
+      .packages-row2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .eco-grid {
+        grid-template-columns: 1fr;
+      }
+      .special {
+        grid-template-columns: 1fr;
+        padding: 32px;
+      }
+      .special-price-box {
+        text-align: left;
+      }
+      footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+      }
+      .footer-copy {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .packages-row2 {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">
+      <div class="nav-logo-mark">S</div>
+      <span class="nav-name">Suhuf</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#hampers">Hampers</a></li>
+      <li><a href="#nilai">Nilai Kami</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <a href="#kontak" class="nav-cta">Pesan Sekarang</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        Eco-Eid Hampers 2026 · 1447 H
+      </div>
+      <p class="hero-eyebrow">Bumi & Manusia Collection</p>
+      <h1 class="hero-title">
+        Memberi<br>
+        dengan <em>Kesadaran</em><br>
+        untuk Bumi
+      </h1>
+      <p class="hero-subtitle">
+        Hampers Lebaran yang lahir dari bumi, dibuat oleh tangan manusia,
+        dan kembali ke alam dengan bijak. Setiap produk merawat diri
+        tanpa melukai lingkungan.
+      </p>
+      <div class="hero-actions">
+        <a href="#hampers" class="btn-primary">Lihat Koleksi Hampers</a>
+        <a href="#about" class="btn-secondary">Tentang Suhuf</a>
+      </div>
+      <p class="hero-price">Mulai dari <strong>IDR 65.000</strong> · Tersedia 8 paket + Special Edition</p>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <img src="https://placehold.co/600x400/e8dfd0/4a5a3a?text=Natural+Candle+%26+Ritual+Set" alt="Paket Aroma & Ritual">
+      </div>
+      <div class="hero-card">
+        <img src="https://placehold.co/400x400/d5e8d0/2d4a2d?text=Premium+Tea+Collection" alt="Paket Premium Tea">
+      </div>
+      <div class="hero-card">
+        <img src="https://placehold.co/400x400/e8d5d0/5a3a2a?text=Recycled+Journal+Set" alt="Paket Jurnal & Tumbuh">
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-num">8+</div>
+      <div class="stat-label">Pilihan Paket</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Bahan Natural & Daur Ulang</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">Handmade</div>
+      <div class="stat-label">Kotak Pelepah Pisang</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">IDR 65rb</div>
+      <div class="stat-label">Harga Mulai dari</div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div>
+      <p class="section-label">Tentang Kami</p>
+      <h2 class="section-title">Born from the Earth, Created for a Better Tomorrow.</h2>
+      <blockquote class="about-quote">
+        "Apa yang berasal dari bumi, seharusnya merawat manusia dan kembali ke bumi dengan cara yang baik."
+      </blockquote>
+      <p class="about-text">
+        Suhuf adalah social-creative enterprise yang berfokus pada produksi kertas daur ulang berbahan limbah pertanian seperti pelepah pisang dan jerami padi, dipadukan dengan inovasi kerajinan tangan.
+      </p>
+      <p class="about-text">
+        Kami mentransformasi hasil samping pertanian dan bahan alami dari komunitas lokal menjadi kertas seni berkualitas tinggi serta produk perawatan diri dari material berkelanjutan. Keberlanjutan adalah inti bisnis kami.
+      </p>
+      <a href="#hampers" class="btn-primary" style="margin-top:12px;display:inline-block">Lihat Koleksi →</a>
+    </div>
+    <div class="about-visual">
+      <div class="about-feature">
+        <div class="about-icon">♻️</div>
+        <div>
+          <div class="about-feat-title">Ekonomi Sirkular</div>
+          <div class="about-feat-desc">Limbah pertanian diubah menjadi produk bernilai tinggi, memperpanjang siklus hidup sumber daya alam.</div>
+        </div>
+      </div>
+      <div class="about-feature">
+        <div class="about-icon">🌾</div>
+        <div>
+          <div class="about-feat-title">Memberdayakan Petani Lokal</div>
+          <div class="about-feat-desc">Berkolaborasi dengan petani, pengrajin, dan artisan lokal untuk ekonomi yang adil dan inklusif.</div>
+        </div>
+      </div>
+      <div class="about-feature">
+        <div class="about-icon">🌿</div>
+        <div>
+          <div class="about-feat-title">Perawatan Diri yang Sadar</div>
+          <div class="about-feat-desc">Produk berbahan alam ramah lingkungan untuk tubuh dan bumi sekaligus.</div>
+        </div>
+      </div>
+      <div class="about-feature">
+        <div class="about-icon">📦</div>
+        <div>
+          <div class="about-feat-title">Kemasan Handmade Zero-Waste</div>
+          <div class="about-feat-desc">Kotak multifungsi dari kertas serat pelepah pisang — indah sekaligus bisa digunakan kembali.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="section" id="hampers" style="background:var(--cream)">
+    <p class="section-label">Koleksi Hampers 2026</p>
+    <h2 class="section-title">Pilih Hampers yang Paling <em style="font-style:italic;color:var(--leaf)">Bermakna</em></h2>
+    <p class="section-sub">Setiap paket dikemas dalam kotak handmade dari kertas daur ulang pelepah pisang, dihias serat dan biji-bijian alami.</p>
+
+    <div class="packages-grid">
+      <!-- Paket 1 -->
+      <div class="pkg-card featured" style="position:relative">
+        <div class="pkg-badge">Terlengkap</div>
+        <div class="pkg-img">
+          <img src="https://placehold.co/400x300/e8dfd0/4a5a3a?text=Ruang+Aroma+Set" alt="Ruang Aroma">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 01</div>
+          <div class="pkg-name">Ruang Aroma: Ritual Tenang untuk Diri</div>
+          <div class="pkg-desc">Ritual sensorik lengkap dengan lilin aromaterapi, garam mandi laut, dan perawatan organik.</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Recycled Banana Sheath Paper Box</div>
+            <div class="pkg-item">Natural Soap Bar</div>
+            <div class="pkg-item">Sea Salt Bath</div>
+            <div class="pkg-item">Natural Coconut Candle</div>
+            <div class="pkg-item">Scented Wax Sachet · Foaming Bag</div>
+            <div class="pkg-item">Free: Greeting Card + Bookmark</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 285.000</div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 1 Ruang Aroma')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paket 2 -->
+      <div class="pkg-card">
+        <div class="pkg-img">
+          <img src="https://placehold.co/400x300/d5e8d0/2d4a2d?text=Premium+Tea+Set" alt="Premium Tea">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 02</div>
+          <div class="pkg-name">Ruang Tenang dalam Setiap Seduhan</div>
+          <div class="pkg-desc">Empat teh premium pilihan dalam kotak handmade untuk menemani momen hangat.</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Recycled Banana Sheath Paper Box</div>
+            <div class="pkg-item">4 Premium Tea Selections (pilih favorit)</div>
+            <div class="pkg-item">Chamomile, Earl Grey, Roselle, Jasmine, dll</div>
+            <div class="pkg-item">Free: Greeting Card + Bookmark</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 195.000</div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 2 Premium Tea')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paket 3 -->
+      <div class="pkg-card">
+        <div class="pkg-img">
+          <img src="https://placehold.co/400x300/e8d5d0/5a3a2a?text=Jurnal+Bertumbuh" alt="Jurnal">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 03</div>
+          <div class="pkg-name">Ruang Baru untuk Bertumbuh</div>
+          <div class="pkg-desc">Jurnal A6 dari kertas daur ulang pelepah pisang untuk menandai awal yang baru.</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Recycled Banana Sheath Paper Gift Box</div>
+            <div class="pkg-item">A6 Notebook dari Kertas Daur Ulang</div>
+            <div class="pkg-item">Preserved Leaf Skeleton Bookmark</div>
+            <div class="pkg-item">Free: Greeting Card</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 189.000</div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 3 Jurnal')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="packages-row2">
+      <!-- Paket 4 -->
+      <div class="pkg-card">
+        <div class="pkg-img">
+          <img src="https://placehold.co/300x200/d0d5e8/2d2a4a?text=Ritual+Diri" alt="Ritual Diri">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 04</div>
+          <div class="pkg-name">Ritual Diri yang Berkelanjutan</div>
+          <div class="pkg-desc">Perawatan alami lengkap: loofah, sabun lerak, cotton pad reusable, sikat bambu.</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Natural Loofah + Foaming Soap Bag</div>
+            <div class="pkg-item">Reusable Cotton Pad · Lerak Soap</div>
+            <div class="pkg-item">Bamboo Cotton Buds · Wheat-Based Razor</div>
+            <div class="pkg-item">Bamboo Toothbrush · Pumice Stone</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 135.000</div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 4')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paket 5 -->
+      <div class="pkg-card">
+        <div class="pkg-img">
+          <img src="https://placehold.co/300x200/e8e0d0/4a3a20?text=Seed+Pencil+Set" alt="Seed Pencil">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 05</div>
+          <div class="pkg-name">Ruang Tumbuh dari Bumi dan untuk Bumi</div>
+          <div class="pkg-desc">4 seed pencil yang bisa ditanam setelah dipakai. Hadiah yang terus tumbuh!</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Pencil Box dari Kertas Daur Ulang</div>
+            <div class="pkg-item">4 Seed Pencil (Lavender, Bunga Matahari, dll)</div>
+            <div class="pkg-item">Preserved Leaf Skeleton Bookmark</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 95.000</div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 5')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paket 6 -->
+      <div class="pkg-card">
+        <div class="pkg-img">
+          <img src="https://placehold.co/300x200/d5e8e0/1a3a3a?text=Ritual+Bersih" alt="Ritual Bersih">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 06</div>
+          <div class="pkg-name">Ritual Bersih dari Bumi</div>
+          <div class="pkg-desc">Set perawatan bersih dari bahan alami dalam kraft paper bag eco-friendly.</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Natural Loofah Pad · Foaming Soap Bag</div>
+            <div class="pkg-item">Reusable Cotton Pad · Lerak Soap</div>
+            <div class="pkg-item">Bamboo Toothbrush · Pumice Stone</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 95.000</div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 6')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paket 7 & 8 -->
+      <div class="pkg-card" style="grid-row:span 1">
+        <div class="pkg-img">
+          <img src="https://placehold.co/300x200/e8d8c0/4a3a20?text=Sabun+Alami" alt="Sentuhan Alami">
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-num">Paket 07 & 08</div>
+          <div class="pkg-name">Sentuhan Alami dari Bumi</div>
+          <div class="pkg-desc">Sabun handmade Coconut & Palm Oil dengan atau tanpa garam mandi laut.</div>
+          <div class="pkg-items">
+            <div class="pkg-item">Paket 7: Soap Bar + Sea Salt Bath — IDR 75.000</div>
+            <div class="pkg-item">Paket 8: Soap Bar + Foaming Bag — IDR 65.000</div>
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">IDR 65.000 <span>mulai</span></div>
+            <button class="pkg-order" onclick="alert('Pesan Paket 7 atau 8')">Pesan ↗</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIAL EDITION -->
+  <div class="special" id="special">
+    <div>
+      <span class="special-tag">✦ Special Edition · Limited Stock</span>
+      <h2 class="special-title">Jejak <em>Special</em><br>dari Bumi</h2>
+      <p class="special-desc">Kotak berbentuk sandal unik handmade dari serat pelepah pisang. Berisi Natural Soap Bar, garam mandi laut, foaming bag, dan pembatas buku rangka daun asli. Momen istimewa yang tak terlupakan.</p>
+      <div class="special-items">
+        <span class="special-pill">Sandal-Shaped Box</span>
+        <span class="special-pill">Natural Soap Bar</span>
+        <span class="special-pill">Sea Salt Bath</span>
+        <span class="special-pill">Foaming Bag</span>
+        <span class="special-pill">Leaf Bookmark</span>
+      </div>
+      <a href="#kontak" class="special-cta">Pesan Special Edition →</a>
+    </div>
+    <div class="special-price-box">
+      <div class="special-price-label">Harga Special</div>
+      <div class="special-price-num">125K</div>
+      <div class="special-price-note">IDR 125.000</div>
+      <div class="limited">Stok Terbatas!</div>
+    </div>
+  </div>
+
+  <!-- ECO VALUES -->
+  <section class="eco" id="nilai">
+    <div style="text-align:center;max-width:600px;margin:0 auto 48px">
+      <p class="section-label">Mengapa Suhuf?</p>
+      <h2 class="section-title">Nilai yang Tertanam di Setiap Produk</h2>
+    </div>
+    <div class="eco-grid">
+      <div class="eco-card">
+        <div class="eco-icon">🌾</div>
+        <h3 class="eco-title">Bahan Limbah Pertanian</h3>
+        <p class="eco-desc">Kotak dan kemasan dibuat dari serat pelepah pisang dan jerami padi, mengubah limbah menjadi karya bernilai tinggi dan memperpanjang siklus hidup bahan alam.</p>
+      </div>
+      <div class="eco-card">
+        <div class="eco-icon">🤝</div>
+        <h3 class="eco-title">Memberdayakan Komunitas Lokal</h3>
+        <p class="eco-desc">Setiap pembelian mendukung petani lokal, pengrajin, dan artisan perawatan alami melalui kolaborasi inklusif dengan penghasilan yang adil dan berkelanjutan.</p>
+      </div>
+      <div class="eco-card">
+        <div class="eco-icon">♻️</div>
+        <h3 class="eco-title">Kemasan Multifungsi</h3>
+        <p class="eco-desc">Kotak handmade yang dirancang untuk digunakan kembali setelah isi habis. Tidak ada yang terbuang — karena bahkan kemasannya pun punya nilai.</p>
+      </div>
+      <div class="eco-card">
+        <div class="eco-icon">🌿</div>
+        <h3 class="eco-title">100% Bahan Natural</h3>
+        <p class="eco-desc">Sabun dari Coconut & Palm Oil, lilin kelapa, teh premium, garam laut asli. Semua bahan dipilih dengan teliti untuk merawat tubuh tanpa membebani bumi.</p>
+      </div>
+      <div class="eco-card">
+        <div class="eco-icon">🎁</div>
+        <h3 class="eco-title">Gratis Aksesori di Setiap Paket</h3>
+        <p class="eco-desc">Setiap hampers dilengkapi greeting card, preserved leaf skeleton bookmark, dan Eid Mubarak hang tag tanpa biaya tambahan sebagai sentuhan personal yang hangat.</p>
+      </div>
+      <div class="eco-card">
+        <div class="eco-icon">🎨</div>
+        <h3 class="eco-title">Pilihan Warna Kotak</h3>
+        <p class="eco-desc">Tersedia beberapa pilihan warna hard box untuk menyesuaikan estetika dan kebutuhan. Custom order untuk corporate hampers juga tersedia atas permintaan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="kontak">
+    <div>
+      <p class="section-label">Hubungi Kami</p>
+      <h2 class="section-title">Siap Memesan atau Ada Pertanyaan?</h2>
+      <p style="font-size:14px;color:var(--text-md);line-height:1.7;margin-bottom:28px">
+        Tim Suhuf siap membantu kamu memilih hampers yang tepat, mengatur pengiriman, atau mendiskusikan custom order untuk korporat.
+      </p>
+      <div class="contact-row">
+        <div class="contact-row-icon">📱</div>
+        <div>
+          <div class="contact-row-label">WhatsApp</div>
+          <div class="contact-row-val">+62 815 15555 878</div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-row-icon">📸</div>
+        <div>
+          <div class="contact-row-label">Instagram</div>
+          <div class="contact-row-val">@suhuf_official</div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-row-icon">💼</div>
+        <div>
+          <div class="contact-row-label">LinkedIn & Shopee</div>
+          <div class="contact-row-val">PT Suhuf Kridasana · Suhufkertasseni</div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <div class="contact-row-icon">🏢</div>
+        <div>
+          <div class="contact-row-label">Perusahaan</div>
+          <div class="contact-row-val">PT Suhuf Kridasana Nusantara</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-title">Kirim Pesanan</div>
+      <div class="form-sub">Isi form ini dan kami akan menghubungimu segera.</div>
+      <div class="form-row">
+        <label class="form-label">Nama Lengkap</label>
+        <input class="form-input" type="text" placeholder="Masukkan nama Anda">
+      </div>
+      <div class="form-row">
+        <label class="form-label">Nomor WhatsApp</label>
+        <input class="form-input" type="tel" placeholder="contoh: 0812-xxxx-xxxx">
+      </div>
+      <div class="form-row">
+        <label class="form-label">Paket yang Diminati</label>
+        <select class="form-select">
+          <option value="">Pilih Paket...</option>
+          <option>Paket 1 – Ruang Aroma (IDR 285.000)</option>
+          <option>Paket 2 – Premium Tea (IDR 195.000)</option>
+          <option>Paket 3 – Ruang Bertumbuh (IDR 189.000)</option>
+          <option>Paket 4 – Ritual Berkelanjutan (IDR 135.000)</option>
+          <option>Paket 5 – Seed Pencil (IDR 95.000)</option>
+          <option>Paket 6 – Ritual Bersih (IDR 95.000)</option>
+          <option>Paket 7 – Sentuhan Bumi (IDR 75.000)</option>
+          <option>Paket 8 – Sentuhan Alami (IDR 65.000)</option>
+          <option>Special Edition – Sandal Box (IDR 125.000)</option>
+          <option>Custom / Corporate Order</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label class="form-label">Jumlah & Catatan</label>
+        <input class="form-input" type="text" placeholder="contoh: 20 pcs, minta greeting card nama tertentu">
+      </div>
+      <button class="form-submit" onclick="alert('Terima kasih! Kami akan segera menghubungi Anda via WhatsApp.')">
+        Kirim Pesanan →
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-logo">Suhuf</div>
+      <div class="footer-tagline">The Art of Sustainable Product & Natural Craft</div>
+    </div>
+    <div class="footer-links">
+      <a href="#about">Tentang</a>
+      <a href="#hampers">Hampers</a>
+      <a href="#nilai">Nilai</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+    <div class="footer-copy">
+      © 2026 PT Suhuf Kridasana Nusantara<br>
+      <span style="color:rgba(255,255,255,0.25)">Eco-Eid Hampers 1447 H</span>
+    </div>
+  </footer>
+</body>
+</html>
